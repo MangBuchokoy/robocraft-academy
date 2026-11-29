@@ -1,0 +1,6 @@
+{
+  "name": "RoboCraft Academy",
+  "description": "Gamified 2D robotics simulator teaching Kinematics, Sensor Fusion, A* Path Planning, Finite State Machines, and PID Control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
